@@ -55,3 +55,5 @@ Route::post('/logout', function () {
 Auth::logout();
 return redirect()->route('login')->with('success', 'Logged out successfully.');
 })->name('logout')->middleware('auth');
+
+// added new lines for testing
